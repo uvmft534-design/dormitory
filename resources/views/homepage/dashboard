@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Baru || Universitas Buddhi Dharma</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Warna Custom UBD */
+        .ubd-red { background-color: #b22a0bff; } 
+        .text-ubd-red { color: #b22a0bff; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="w-full py-3 px-4 lg:px-8 flex justify-between items-center bg-white shadow-sm sticky top-0 z-50">
+        <div class="flex items-center gap-3">
+            <a href="{{ url('/') }}" class="flex-shrink-0">
+                <img src="logo.png" alt="Logo UBD" class="h-12 w-auto object-contain">
+            </a>
+            <div class="flex flex-col justify-center">
+                <span class="text-lg font-bold text-gray-900 leading-tight tracking-tight">
+                    Universitas Buddhi Dharma
+                </span>
+                <span class="text-xs font-medium text-gray-500 tracking-wide italic">
+                    Kreativitas Membangun Inovasi
+                </span>
+            </div>
+        </div>
+
+        <div class="hidden xl:flex gap-6 text-sm font-semibold text-gray-600 uppercase tracking-wide">
+            <a href="{{ url('/') }}" class="hover:text-ubd-red transition">Home</a>
+            <a href="#" class="hover:text-ubd-red transition">Distance Learning Program</a>
+            <a href="#" class="hover:text-ubd-red transition">About Us</a>
+            <a href="#" class="hover:text-ubd-red transition">Foundation</a>
+            <a href="#" class="hover:text-ubd-red transition">Admission</a>
+            <a href="#" class="hover:text-ubd-red transition">Dormitory</a>
+            <a href="#" class="hover:text-ubd-red transition">More</a>
+        </div>
+
+        <div class="hidden md:flex border border-gray-300 rounded overflow-hidden flex-shrink-0">
+            <button class="bg-yellow-400 px-3 py-1 text-xs font-bold text-white">EN</button>
+            <button class="bg-white px-3 py-1 text-xs font-bold text-gray-500 hover:bg-gray-100">ID</button>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-6 lg:px-12 py-10">
+        
+        <div class="mb-8 border-b border-gray-200 pb-4">
+            <h1 class="text-3xl font-bold text-gray-900">Halaman Baru (Polo)</h1>
+            <p class="text-gray-500 mt-2">Ini adalah halaman kosong dengan header yang sama.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 h-96 flex flex-col items-center justify-center text-center">
+            
+            <div class="bg-gray-100 p-4 rounded-full mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </div>
+
+            <h2 class="text-xl font-semibold text-gray-800">Konten Anda Disini</h2>
+            <p class="text-gray-500 max-w-md mt-2">
+                Anda bisa mulai mendesain halaman baru ini di dalam tag <code>&lt;main&gt;</code>. Header di atas akan tetap sama.
+            </p>
+
+            <a href="{{ url('/') }}" class="mt-6 px-6 py-2 bg-gray-900 text-white rounded hover:bg-ubd-red transition">
+                Kembali ke Home
+            </a>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

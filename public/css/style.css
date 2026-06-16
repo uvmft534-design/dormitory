@@ -1,0 +1,136 @@
+:root {
+    --yellow: #ffeb3b; /* Kuning unibase */
+    --black: #111;
+    --gray: #f8f9fa;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    color: var(--black);
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Navbar */
+.navbar {
+    padding: 20px 0;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-weight: 800;
+    font-size: 24px;
+    text-decoration: none;
+    color: var(--black);
+}
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.nav-menu a {
+    text-decoration: none;
+    color: var(--black);
+    font-weight: 600;
+    font-size: 14px;
+}
+.nav-menu a:hover {
+    background: var(--yellow); /* Efek highlight */
+}
+.btn-reserv {
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* Hero Section */
+/* Di file public/css/style.css */
+
+.hero {
+    /* --- Kode lama Anda --- */
+    background: url('UBD2.jpg') center/cover no-repeat; 
+    padding: 100px 0;
+    min-height: 500px;
+    position: relative;
+    color: white; 
+    
+    /* --- TAMBAHKAN INI --- */
+    /* Ini membuat efek transisi halus selama 0.5 detik */
+    transition: background-image 0.5s ease-in-out;
+}
+/* Overlay gelap supaya teks terbaca */
+.hero::before {
+    content: '';
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.4);
+    z-index: 0;
+}
+.hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.3;
+    max-width: 700px;
+}
+.highlight {
+    background-color: rgba(255, 255, 255, 0.1); /* Transparan dikit */
+}
+.btn-cta {
+    background: var(--yellow);
+    color: black;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: 800;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* Why Us */
+.why-us {
+    padding: 80px 0;
+    text-align: center;
+}
+.features-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+.feature-card {
+    width: 30%;
+}
+
+/* Split Section */
+.split-layout {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 0;
+    background-color: var(--gray);
+}
+.image-part img {
+    width: 100%;
+    border-radius: 5px;
+}
+.text-part h2 .highlight {
+    background-color: var(--yellow);
+    color: black;
+    padding: 0 5px;
+}
